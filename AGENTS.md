@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All portfolio copy and links live in `src/content/portfolio.ts`; `src/routes/index.tsx` only renders it. Why: the owner replaces content (photo, video, projects) without touching layout.
+- Unfilled content is modelled as `null` / `placeholder: true` in that file and rendered as a dashed "Por preencher" block. Why: missing items must stay visible until the owner supplies them.
+- The CV is a Lovable asset pointer (`src/assets/*.asset.json`), linked same-origin with the `download` attribute. Why: `download` is ignored cross-origin.
