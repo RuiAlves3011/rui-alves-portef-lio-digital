@@ -73,20 +73,14 @@ export const experience = [
 ];
 
 export const technicalSkills = [
-  { group: "Redes", items: ["Wireshark", "GNS3"] },
-  { group: "Programação", items: ["Python", "C++"] },
-  {
-    group: "Eletrónica e automação",
-    items: ["ESP32", "Arduino", "Circuitos", "Sensores", "Domótica"],
-  },
-  { group: "Hardware", items: ["Montagem de equipamentos", "Manutenção"] },
+  { group: "Eletrónica", items: ["Circuitos", "Sensores", "Montagem de equipamentos"] },
+  { group: "Automação", items: ["ESP32", "Arduino", "Domótica"] },
+  { group: "Python", items: ["Automatização de tarefas"] },
 ];
 
 export const softSkills = [
+  { title: "Comunicação", note: "Apresentação e defesa da PAP perante o júri." },
   { title: "Trabalho em equipa", note: "Apoio diário a técnicos durante o estágio." },
-  { title: "Resolução de problemas", note: "Diagnóstico de avarias em contexto real." },
-  { title: "Organização", note: "Triagem e gestão de materiais e componentes." },
-  { title: "Autonomia", note: "Montagem e testes da PAP do início ao fim." },
 ];
 
 export const languages = [
@@ -115,10 +109,10 @@ export const projects: Project[] = [
   },
 ];
 
-// POR PREENCHER: substituir pelos interesses reais e mudar para `false`.
-export const interestsArePlaceholder = true;
+// Mudar para `true` se os interesses voltarem a ser exemplos por preencher.
+export const interestsArePlaceholder: boolean = false;
 export const interests = [
-  { title: "Interesse 1", note: "Ex.: um desporto, clube ou atividade regular." },
-  { title: "Interesse 2", note: "Ex.: tecnologia que exploras por conta própria." },
-  { title: "Interesse 3", note: "Ex.: voluntariado, música, viagens." },
+  { title: "Videojogos", note: "Jogo desde criança e gosto de desafios mentais." },
+  { title: "Cibersegurança", note: "Quero aprofundar os meus conhecimentos nesta matéria." },
+  { title: "Automação", note: "Ganhei o gosto no secundário e mantenho-o até hoje." },
 ];

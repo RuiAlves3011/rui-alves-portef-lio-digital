@@ -101,8 +101,8 @@ function Index() {
     <div className="min-h-screen bg-background text-foreground">
       <header className="sticky top-0 z-20 border-b border-ink-foreground/10 bg-ink/95 text-ink-foreground backdrop-blur-sm">
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-4 px-5 sm:px-8">
-          <a href="#topo" className="font-mono text-sm font-medium tracking-tight">
-            rui<span className="text-signal">.</span>alves
+          <a href="#topo" className="text-sm font-semibold tracking-tight">
+            {profile.name}
           </a>
           <nav aria-label="Secções" className="hidden gap-6 text-sm text-ink-muted md:flex">
             {nav.map((item) => (
