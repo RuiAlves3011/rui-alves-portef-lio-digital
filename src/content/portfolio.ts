@@ -102,7 +102,7 @@ export const projects: Project[] = [
     meta: "Guia 11 · Aprendizagem e Projetos de Comunicações · ESTGA",
     goal: "Configurar NAT dinâmico com overload e redirecionamento de portas, para permitir o acesso à Internet a uma rede privada e a um servidor interno.",
     did: "Montei a rede no GNS3 e configurei rotas, uma ACL e uma pool de endereços públicos num router Cisco. Usei o Wireshark para analisar os pacotes antes e depois da tradução e configurei o redirecionamento de portas para um servidor interno.",
-    result: null, // POR PREENCHER: o que ficou a funcionar
+    result: "Finalizado.",
     tags: ["GNS3", "Cisco", "NAT", "Wireshark"],
   },
 ];
