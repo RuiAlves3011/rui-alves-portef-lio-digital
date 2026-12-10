@@ -1,6 +1,7 @@
 // Todo o conteúdo do portefólio vive aqui. Para atualizar o site, basta editar este ficheiro.
 // Campos a `null` ou com `placeholder: true` aparecem no site marcados como "Por preencher".
 import cvAsset from "@/assets/CV_Rui_Alves.pdf.asset.json";
+import photoAsset from "@/assets/rui-alves.jpg.asset.json";
 
 export type Project = {
   title: string;
@@ -32,7 +33,7 @@ export const links: {
   cv: cvAsset.url,
   cvFilename: "CV_Rui_Alves.pdf",
   video: null, // POR PREENCHER: ligação para o vídeo de apresentação
-  photo: null, // POR PREENCHER: fotografia com aspeto profissional
+  photo: photoAsset.url,
 };
 
 // Máximo 150 palavras.
