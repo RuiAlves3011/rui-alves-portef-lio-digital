@@ -21,7 +21,7 @@ export const profile = {
   school: "ESTGA · Universidade de Aveiro",
   location: "Aveiro, Portugal",
   email: "rui.m.alves@ua.pt",
-  tagline: "Redes, sistemas e eletrónica — do circuito ao código.",
+  tagline: "Redes sistemas e eletrónica — do circuito ao código.",
 };
 
 export const links: {
