@@ -39,6 +39,7 @@ const nav = [
   { href: "#competencias", label: "Competências" },
   { href: "#projetos", label: "Projetos" },
   { href: "#interesses", label: "Interesses" },
+  { href: "#pitch", label: "Pitch" },
   { href: "#contacto", label: "Contacto" },
 ];
 
@@ -344,10 +345,47 @@ function Index() {
           </ul>
         </Section>
 
+        <Section id="pitch" index="06" title="Pitch">
+          {links.videoEmbed ? (
+            <div className="max-w-[340px]">
+              <div className="aspect-[9/16] overflow-hidden rounded-xl border border-border bg-ink shadow-xs">
+                <iframe
+                  src={links.videoEmbed}
+                  title={`Vídeo de apresentação de ${profile.name}`}
+                  loading="lazy"
+                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  className="size-full"
+                />
+              </div>
+              {links.video ? (
+                <a
+                  href={links.video}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-4 inline-flex items-center gap-2 text-sm font-medium underline decoration-signal decoration-2 underline-offset-4"
+                >
+                  <PlayCircle className="size-4" aria-hidden />
+                  Ver no YouTube
+                </a>
+              ) : null}
+            </div>
+          ) : (
+            <div
+              data-testid="pitch-placeholder"
+              className="flex aspect-[9/16] max-w-[340px] flex-col items-center justify-center gap-3 rounded-xl border-2 border-dashed border-border p-6 text-center text-muted-foreground"
+            >
+              <PlayCircle className="size-12" aria-hidden />
+              <Todo />
+              <p className="text-sm">Vídeo de apresentação</p>
+            </div>
+          )}
+        </Section>
+
         {/* Contacto */}
         <section id="contacto" className="scroll-mt-14 bg-ink text-ink-foreground">
           <div className="mx-auto max-w-5xl px-5 py-16 sm:px-8 sm:py-20">
-            <p className="font-mono text-xs text-signal">06</p>
+            <p className="font-mono text-xs text-signal">07</p>
             <h2 className="mt-2 text-3xl font-semibold tracking-tight">Contacto e ligações</h2>
             <a
               href={`mailto:${profile.email}`}

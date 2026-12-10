@@ -27,12 +27,15 @@ export const links: {
   cv: string;
   cvFilename: string;
   video: string | null;
+  videoEmbed: string | null;
   photo: string | null;
 } = {
   linkedin: "https://www.linkedin.com/in/rui-alves-estga/",
   cv: cvAsset.url,
   cvFilename: "CV_Rui_Alves.pdf",
-  video: null, // POR PREENCHER: ligação para o vídeo de apresentação
+  // Vídeo de apresentação (pitch). Pôr ambos a `null` para voltar a "Por preencher".
+  video: "https://youtube.com/shorts/7-j_-weRfAI",
+  videoEmbed: "https://www.youtube-nocookie.com/embed/7-j_-weRfAI", // endereço para mostrar o vídeo dentro do site
   photo: photoAsset.url,
 };
 
