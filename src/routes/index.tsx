@@ -346,16 +346,17 @@ function Index() {
         </Section>
 
         <Section id="pitch" index="06" title="Pitch">
-          {links.videoEmbed ? (
+          {links.videoFile ? (
             <div className="max-w-[340px]">
               <div className="aspect-[9/16] overflow-hidden rounded-xl border border-border bg-ink shadow-xs">
-                <iframe
-                  src={links.videoEmbed}
-                  title={`Vídeo de apresentação de ${profile.name}`}
-                  loading="lazy"
-                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
-                  className="size-full"
+                <video
+                  src={links.videoFile}
+                  {...(links.videoPoster ? { poster: links.videoPoster } : {})}
+                  controls
+                  playsInline
+                  preload="none"
+                  aria-label={`Vídeo de apresentação de ${profile.name}`}
+                  className="size-full object-cover"
                 />
               </div>
               {links.video ? (

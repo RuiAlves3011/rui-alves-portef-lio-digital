@@ -2,6 +2,8 @@
 // Campos a `null` ou com `placeholder: true` aparecem no site marcados como "Por preencher".
 import cvAsset from "@/assets/CV_Rui_Alves.pdf.asset.json";
 import photoAsset from "@/assets/rui-alves.jpg.asset.json";
+import pitchPosterAsset from "@/assets/pitch-rui-alves-capa.jpg.asset.json";
+import pitchVideoAsset from "@/assets/pitch-rui-alves.mp4.asset.json";
 
 export type Project = {
   title: string;
@@ -27,15 +29,17 @@ export const links: {
   cv: string;
   cvFilename: string;
   video: string | null;
-  videoEmbed: string | null;
+  videoFile: string | null;
+  videoPoster: string | null;
   photo: string | null;
 } = {
   linkedin: "https://www.linkedin.com/in/rui-alves-estga/",
   cv: cvAsset.url,
   cvFilename: "CV_Rui_Alves.pdf",
-  // Vídeo de apresentação (pitch). Pôr ambos a `null` para voltar a "Por preencher".
+  // Vídeo de apresentação (pitch). Pôr `video` e `videoFile` a `null` para voltar a "Por preencher".
   video: "https://youtube.com/shorts/7-j_-weRfAI",
-  videoEmbed: "https://www.youtube-nocookie.com/embed/7-j_-weRfAI", // endereço para mostrar o vídeo dentro do site
+  videoFile: pitchVideoAsset.url, // ficheiro original do vídeo, mostrado na secção Pitch
+  videoPoster: pitchPosterAsset.url, // imagem mostrada antes de o vídeo começar
   photo: photoAsset.url,
 };
 
