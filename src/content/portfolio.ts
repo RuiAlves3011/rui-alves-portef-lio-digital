@@ -45,9 +45,9 @@ export const links: {
 
 // Máximo 150 palavras.
 export const bio = [
-  "Sou o Rui Alves, estudante do CTeSP em Redes e Sistemas Informáticos na ESTGA, Universidade de Aveiro. Venho de um curso profissional de Automação Eletrónica e Computadores, onde ganhei o gosto por perceber como as coisas funcionam por dentro — do circuito ao código.",
-  "Na minha PAP construí uma casa automatizada com ESP32 e Arduino, avaliada com 18 valores. No estágio na Reis e Ana apoiei técnicos em assistências, na montagem de equipamentos e no diagnóstico de avarias em contexto real.",
-  "Hoje uso Wireshark e GNS3 para analisar tráfego e simular redes, e Python para automatizar tarefas. Procuro um estágio final onde possa aplicar o que sei sobre redes, assistência técnica e sistemas.",
+  "Sou estudante de Redes e Sistemas Informáticos na ESTGA, com formação anterior em Automação Eletrónica e Computadores.",
+  "Ao longo do meu percurso académico, tive a oportunidade de estagiar na Reis e Ana, onde ganhei alguma experiência em contexto prático de trabalho. A minha Prova de Aptidão Profissional foi uma casa automatizada que me permitiu pôr as minhas competências à prova.",
+  "Tenho interesse em aprofundar o meu conhecimento dentro da área de redes e sistemas para poder ser uma mais-valia para a empresa em que vier a trabalhar.",
 ];
 
 export const education = [
