@@ -289,16 +289,18 @@ function Index() {
                 <dl
                   className={`mt-6 grid gap-5 sm:grid-cols-3 ${project.placeholder ? "text-muted-foreground" : ""}`}
                 >
-                  {[
-                    ["Objetivo", project.goal],
-                    ["O que fiz", project.did],
-                    ["Resultado", project.result],
-                  ].map(([label, text]) => (
+                  {(
+                    [
+                      ["Objetivo", project.goal],
+                      ["O que fiz", project.did],
+                      ["Resultado", project.result],
+                    ] as const
+                  ).map(([label, text]) => (
                     <div key={label}>
                       <dt className="font-mono text-xs uppercase tracking-wider text-accent-foreground">
                         {label}
                       </dt>
-                      <dd className="mt-2 text-[15px] leading-relaxed">{text}</dd>
+                      <dd className="mt-2 text-[15px] leading-relaxed">{text ?? <Todo />}</dd>
                     </div>
                   ))}
                 </dl>

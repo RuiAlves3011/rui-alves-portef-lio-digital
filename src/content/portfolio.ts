@@ -8,7 +8,7 @@ export type Project = {
   meta: string;
   goal: string;
   did: string;
-  result: string;
+  result: string | null; // `null` aparece como "Por preencher"
   tags: string[];
   placeholder?: true;
 };
@@ -98,14 +98,12 @@ export const projects: Project[] = [
     tags: ["ESP32", "Arduino", "C++", "Domótica"],
   },
   {
-    // POR PREENCHER: substituir pelo segundo projeto ou evidência e apagar `placeholder`.
-    title: "Segundo projeto ou evidência",
-    meta: "Ex.: projeto de aula, rede em casa, repositório GitHub, certificação Cisco",
-    goal: "Que problema ou desafio quiseste resolver.",
-    did: "O que fizeste, com que ferramentas.",
-    result: "O que ficou a funcionar, a nota ou o que aprendeste.",
-    tags: [],
-    placeholder: true,
+    title: "Configuração de NAT em Cisco (GNS3)",
+    meta: "Guia 11 · Aprendizagem e Projetos de Comunicações · ESTGA",
+    goal: "Configurar NAT dinâmico com overload e redirecionamento de portas, para permitir o acesso à Internet a uma rede privada e a um servidor interno.",
+    did: "Montei a rede no GNS3 e configurei rotas, uma ACL e uma pool de endereços públicos num router Cisco. Usei o Wireshark para analisar os pacotes antes e depois da tradução e configurei o redirecionamento de portas para um servidor interno.",
+    result: null, // POR PREENCHER: o que ficou a funcionar
+    tags: ["GNS3", "Cisco", "NAT", "Wireshark"],
   },
 ];
 
